@@ -31,4 +31,23 @@
 Because all indents exclude tab is not able to be used in '<<-' heardocuments.
 （'<<-'を使用したヒアドキュメントでは、タブ以外を無視してくれないため）
 
+## Names of functions（関数名の付け方）
+Use system Hungarian notation（システムハンガリアン風に、接頭辞をつける形式を使用する）
 
+## file dividing（ファイル分割）
+Devide 'APPROPRIATE SIZXE'（「適切なサイズ」に分割を） -> 'HOW LONG SIZE is it APPROPRIATE!'（幾つがその「適切なサイズ」とならやんだ！）:anger:
+* TBD
+---
+memosrandom in japanese
+
+about file dividing
+省メモリなら1 function - 1 file -> i-node 枯渇対策を考える
+富豪メモリならall function - 1 file (e.g. /etc/init.d/functions)-> namespace 大丈夫か？　overwriteしない？　不要なfunction読み込む必要ある？
+
+about directory structure
++${TOOLS_HOME_DIR}
++-bin 実行ファイル（バイナリじゃないから"bin"って名前はアレかもしれないけど、まぁ慣習だわな）
++-conf 設定ファイル
++-log ログファイル
+
+かなぁ。
